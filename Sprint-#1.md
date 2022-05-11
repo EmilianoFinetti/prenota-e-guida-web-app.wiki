@@ -1,11 +1,9 @@
-# **Sprint \#1**
+# Backlog:
 
-## Backlog:
+# Branching Strategy:
 
-## Branching Strategy:
+# Definition of Done:
 
-## Definition of Done:
+# Goal:
 
-## Goal:
-
-## Notes:
+# Notes:
