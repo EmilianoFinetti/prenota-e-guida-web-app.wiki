@@ -1,18 +1,6 @@
 # Project: **Prenota e Guida**
 
-***
 ### Team members:
-* Diego Arrondo
-* Emiliano Finetti - FinettiEmiliano (emiliano.finetti@studenti.unitn.it)
-* Jacopo Bennati
-***
-
-## **Sprint \#1**
-
-### Backlog:
-
-### Branching Strategy:
-
-### Definition of Done:
-
-### Goal:
+* Diego Arrondo    - [Diego Arrondo](https://github.com/DiegoArrondo) (diego.arrondo@studenti.unitn.it)
+* Emiliano Finetti - [Emiliano Finetti](https://github.com/FinettiEmiliano) (emiliano.finetti@studenti.unitn.it)
+* Jacopo Bennati   - [Jacopo Bennati](https://github.com/) (jacopo.bennati@studenti.unitn.it)
